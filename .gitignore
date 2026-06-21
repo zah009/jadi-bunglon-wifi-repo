@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Jangan pernah commit file yang berisi password asli
+*-local.sh
+.env
